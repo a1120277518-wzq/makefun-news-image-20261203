@@ -1,9 +1,12 @@
-# Sum up 3 December's world news in one image — draft
+# Sum up 3 December's world news in one image
 
-Draft entry for the make.fun bounty
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/a1120277518-wzq/makefun-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/a1120277518-wzq/makefun-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
+Entry for the make.fun bounty
 https://make.fun/bounty/news-image-20261203
 ($100, 50 places, deadline 2026-12-05 08:00 CST as checked on 2026-12-03).
-**Not submitted.** No registration, wallet, or GitHub repository has been created.
 
 ## Image
 
