@@ -12,6 +12,8 @@ from pathlib import Path
 
 def main() -> None:
     source = Path(__file__).resolve().parent / "entry.png"
+    if not source.is_file():
+        raise FileNotFoundError(f"bundled image missing: {source}")
     destination = Path(os.environ.get("MAKEFUN_OUTPUT_PATH", "/output/entry.png"))
     destination.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(source, destination)
